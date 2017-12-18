@@ -1,1 +1,1 @@
-Welcome to the cj_reservation_sys wiki!
+Welcome to the Reservation System Dev. wiki!
